@@ -1,8 +1,8 @@
 # Defend Your Weirdest Food Combo in One Line
 
-[![Prize: $5](https://img.shields.io/badge/prize-%245-brightgreen)](https://make.fun/competitions/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
-[![Bounty: make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/competitions/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
-[![Rank: top 10 paid](https://img.shields.io/badge/rank-top_10_paid-gold)](https://make.fun/competitions/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
+[![make.fun · u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
+[![rank](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/gp897318-beep/g290-food-combo-defense/rank.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
+[![reward](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/gp897318-beep/g290-food-combo-defense/reward.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
 
 Entry for the [make.fun bounty "Defend Your Weirdest Food Combo in One Line"](https://make.fun/competitions/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870) ($5 prize, top 10 paid, free entry).
 
